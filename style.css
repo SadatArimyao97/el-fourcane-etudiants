@@ -1,0 +1,17 @@
+body { font-family: Arial, sans-serif; background:#e9f2fb; color:#333; }
+.container { max-width:1000px; margin:20px auto; padding:10px; }
+.card { background:white; padding:15px; border-radius:8px; box-shadow:0 2px 6px rgba(0,0,0,0.05); }
+.topbar{ display:flex; justify-content:space-between; align-items:center; background:linear-gradient(90deg,#2b7de9,#1f5fc4); color:white; padding:10px 15px; }
+.topbar .user{display:flex; align-items:center; gap:10px}
+.avatar{width:40px; height:40px; border-radius:50%; object-fit:cover}
+.btn{display:inline-block; background:#2b7de9; color:white; padding:10px 15px; border-radius:6px; text-decoration:none}
+.btn.red{background:#c0392b}
+.chat{display:flex; gap:20px}
+.left{flex:2}
+.right{flex:1}
+.messages{height:500px; overflow:auto; background:#f7fbff; padding:10px; border-radius:6px}
+.msg{padding:6px; border-bottom:1px solid #e8f0fb}
+.mini{width:28px; height:28px; border-radius:50%; vertical-align:middle; margin-right:8px}
+input, textarea{width:100%; padding:8px; margin:6px 0; border-radius:6px; border:1px solid #c6defa}
+button{background:#2b7de9; color:white; padding:8px 12px; border:none; border-radius:6px}
+.groupItem{padding:8px; border-bottom:1px solid #eef6ff}
